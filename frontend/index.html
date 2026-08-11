@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang = "en"> 
+    <head>
+        <meta charset="UTF-8">
+        <title> Task Manager</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div id="app-container">
+            <div id = "form-container">
+                <input type="text" id="title-input" placeholder="Title">
+                <input type="text" id="description-input" placeholder="Description">
+                <button id="add-task-button">Add Task</button>
+            </div>
+            <ul id="task-list">
+                <li>
+                    <div class="task">
+                        <div class="task-info">
+                        <h4>Title1 (Pending)</h4>
+                        <p>Description1</p>
+                        </div>
+                        <div class="task-buttons">
+                            <button id="change-state">Start</button>
+                            <button id="delete">Delete</button>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="task">
+                        <div class="task-info">
+                        <h4>Title2 (Started)</h4>
+                        <p>Description2</p>
+                        </div>
+                        <div class="task-buttons">
+                            <button id="change-state">Complete</button>
+                            <button id="delete">Delete</button>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <div class="task">
+                        <div class="task-info">
+                        <h4>Title3 (Completed)</h4>
+                        <p>Description1</p>
+                        </div>
+                        <div class="task-buttons">
+                            <button id="delete">Delete</button>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </body>
+</html>

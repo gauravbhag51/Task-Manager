@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+}
+
+#form-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+#title-input, #description-input{
+    min-width: 400px;
+}
+
+li{
+    list-style: none;
+}
+
+.task{
+    border: 1px solid black;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
